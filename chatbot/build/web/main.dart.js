@@ -7790,7 +7790,7 @@ case 2:q=$.jX
 p=(q==null?$.jX=$.G3():q).rI("[DEFAULT]")
 A.j6(p,$.qx(),!0)
 s=3
-return A.J(A.aGs(new A.iO(p)).gLx().lL(B.zL,B.zM,new A.u7("App Check Debug Token",""),B.AH),$async$WN)
+return A.J(A.aGs(new A.iO(p)).gLx().lL(B.zL,B.zM,new A.u7("",""),B.AH),$async$WN)
 case 3:if($.Z==null)A.ayf()
 q=$.Z
 q.toString
@@ -88588,7 +88588,7 @@ r($,"aV5","bd",()=>$.atv())
 r($,"aUC","aqa",()=>{A.aJP()
 return B.zX})
 r($,"aQF","aq0",()=>A.aJT(null))
-r($,"aQu","aB7",()=>{var q=null,p=A.aGq(),o=A.aF8("system",A.d([A.axS("You Are Friendly ChatBot , Assist Accurately And Clearly")],t.Uz)),n=p.c,m=A.d([],A.ae("y<zV>")),l=A.aL_("gemini-3.8-flash"),k=A.aLS("firebasevertexai.googleapis.com","v1beta/projects/"+n.gUS().d),j=n.gUS()
+r($,"aQu","aB7",()=>{var q=null,p=A.aGq(),o=A.aF8("system",A.d([A.axS("You Are Friendly ChatBot , Assist Accurately And Clearly")],t.Uz)),n=p.c,m=A.d([],A.ae("y<zV>")),l=A.aL_(""),k=A.aLS("firebasevertexai.googleapis.com","v1beta/projects/"+n.gUS().d),j=n.gUS()
 n=A.aEr(p.d,p.e,n,!1)
 p=new A.Ye(A.d([],t.O))
 return new A.IW(m,q,q,q,o,new A.a3B(j.a,p,n),new A.I5(),new A.aiP(k,l))})
