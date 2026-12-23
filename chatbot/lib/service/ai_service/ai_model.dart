@@ -7,7 +7,7 @@ class AIModel
  static GenerativeModel modelGemini = 
  FirebaseAI.googleAI().generativeModel
  (
-  model : "gemini-3.8-flash",
+  model : const String.fromEnvironment("AI_Model"),
   systemInstruction : 
   Content.system
   (

@@ -19,7 +19,7 @@ Future<void> main() async {
  (
   providerWeb : WebDebugProvider
   (
-   debugToken : "App Check Debug Token"
+   debugToken : const String.fromEnvironment("Web_App_Check_Debug_Token")
   )
  );
   
