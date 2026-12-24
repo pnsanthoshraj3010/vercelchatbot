@@ -17,10 +17,13 @@ Future<void> main() async {
  );
  await FirebaseAppCheck.instance.activate
  (
-  providerWeb : WebDebugProvider
-  (
-   debugToken : const String.fromEnvironment("Web_App_Check_Debug_Token")
-  )
+  providerWeb : Uri.base.host == 'localhost'
+    ? WebDebugProvider(
+        debugToken: const String.fromEnvironment("Web_App_Check_Debug_Token"),
+      )
+    : ReCaptchaEnterpriseProvider(
+        const String.fromEnvironment("Recaptcha_Site_Key"),
+      ),
  );
   
  runApp(const MyApp());
