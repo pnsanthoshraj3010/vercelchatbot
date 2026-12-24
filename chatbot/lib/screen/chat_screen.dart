@@ -35,7 +35,7 @@ class _ChatScreenState extends State<ChatScreen>
      style : 
      TextStyle
      (
-      fontFamily : "American Captain",
+      fontFamily : "american_captain",
       fontSize : 50,
       color : ColorConstant.teal
      ),
